@@ -99,16 +99,16 @@ public class PortfolioService
             ProjectContext: "Computer Science Coursework",
             ReferenceUrl: "https://www.linkedin.com/in/maaz-shaikh-932374269/",
             Rating: 5
-        ),
-        new(
-            AuthorName: "Dr. Ashwini Jha",
-            Role: "Associate Professor in CSE Dept. & Mentor in Final year project and Research",
-            Company: null,
-            Quote: "Areeb consistently stood out for his structured approach to problem-solving and clean implementation. During his final-year project and research paper evaluation, he didn't just present working features—he clearly justified the architectural trade-offs, responded thoughtfully to technical feedback, and maintained strong discipline in both code quality and documentation.",
-            ProjectContext: "Final year project & Research Paper",
-            ReferenceUrl: "https://www.linkedin.com/in/ashwinijha/",
-            Rating: 5
         )
+        // new(
+        //     AuthorName: "Dr. Ashwini Jha",
+        //     Role: "Associate Professor in CSE Dept. & Mentor in Final year project and Research",
+        //     Company: null,
+        //     Quote: "Areeb consistently stood out for his structured approach to problem-solving and clean implementation. During his final-year project and research paper evaluation, he didn't just present working features—he clearly justified the architectural trade-offs, responded thoughtfully to technical feedback, and maintained strong discipline in both code quality and documentation.",
+        //     ProjectContext: "Final year project & Research Paper",
+        //     ReferenceUrl: "https://www.linkedin.com/in/ashwinijha/",
+        //     Rating: 5
+        // )
     ];
 
 }
