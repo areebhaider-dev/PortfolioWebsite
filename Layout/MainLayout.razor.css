@@ -55,6 +55,52 @@ footer {
     z-index: 2;
 }
 
+/* Sticky sticker-style Download Resume button */
+.resume-sticker {
+    position: fixed;
+    right: 1.75rem;
+    bottom: 1.75rem;
+    z-index: 100;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.2rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    background-color: #3730a3;
+    border: 2px solid #ffffff;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(30, 27, 75, 0.22);
+    transform: rotate(-2deg);
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resume-sticker:hover {
+    background-color: #1e1b4b;
+    transform: rotate(0deg) translateY(-3px) scale(1.03);
+    box-shadow: 0 12px 26px rgba(30, 27, 75, 0.28);
+}
+
+.resume-sticker:active {
+    transform: rotate(0deg) translateY(0) scale(0.98);
+}
+
+.resume-sticker:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(55, 48, 163, 0.35), 0 8px 20px rgba(30, 27, 75, 0.22);
+}
+
+@media (max-width: 600px) {
+    .resume-sticker {
+        right: 1rem;
+        bottom: 1rem;
+        padding: 0.65rem 1.05rem;
+        font-size: 0.8rem;
+    }
+}
 
 
 /* Responsive design */

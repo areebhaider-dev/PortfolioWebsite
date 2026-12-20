@@ -5,7 +5,7 @@ const e=()=>(async()=>{try{return new WebAssembly.Module(Uint8Array.from(atob("A
   "mainAssemblyName": "Portfolio",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-Orec5LxFUJIPLirx66pUo9hK8M7w8HhisV7RrI4acBw=",
+    "hash": "sha256-GSeoIoR56pGCS3owcModE+VVqFkLYRlXS4XVM1AuC14=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.816pn5h37b.js"
@@ -1468,18 +1468,18 @@ const e=()=>(async()=>{try{return new WebAssembly.Module(Uint8Array.from(atob("A
         "cache": "force-cache"
       },
       {
-        "payloadSize": 69712,
+        "payloadSize": 72784,
         "virtualPath": "Portfolio.wasm",
-        "name": "Portfolio.7j7l9w8ren.wasm",
-        "hash": "sha256-nX2yV9HLzuqJREFBG82/LSSWkazeU2PT8BVQ7PyOuuo=",
+        "name": "Portfolio.evp0ypl0hg.wasm",
+        "hash": "sha256-BsfAbGr2Sc/IzIdTJbqJoNJXRbegqyYrZktjIeYmq9I=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "Portfolio.pdb",
-        "name": "Portfolio.yyfh3i8eap.pdb",
-        "hash": "sha256-5ikZExGv5MbGehZnyVcbD0/xN14OrZMDermHF5kTp6M=",
+        "name": "Portfolio.iz6zyn97mm.pdb",
+        "hash": "sha256-HnzOCE5J5q9XPwI0liq5Szh0qdIoDTkgqY7Wf3dYQL0=",
         "cache": "force-cache"
       }
     ],

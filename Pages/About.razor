@@ -1,8 +1,7 @@
 @page "/about"
-
 @inject PortfolioService Experiences
 
-@code{
+@code {
     public IReadOnlyList<ExperienceItem> experiences = [];
 
     protected override void OnInitialized()
@@ -11,28 +10,67 @@
     }
 }
 
-<article class="aboutme">
-    <section class="bio">
-        <h3><strong>Who am I?</strong></h3>
-        <p>I’m Areeb Haider, a software engineer focused on building reliable backend systems and clean web interfaces with C#, .NET, and Blazor.<br><br />I care about straightforward architecture, predictable behavior, and stripping out unnecessary complexity—whether I'm designing distributed schedulers like Chronos, real-time collaborative tools like Slate, or AI workflow platforms like Foundry. <br><br /> I also spend time sharpening my fundamentals in data structures, algorithms, and C++ to write software that stays fast and maintainable under real-world load.</p>
+<article class="aboutme" aria-labelledby="about-heading">
+    <header class="about-heading">
+        <p class="eyebrow">About</p>
+        <h1 id="about-heading">Who am I?</h1>
+    </header>
+
+    <section class="about-panel bio">
+        <span class="section-label">Background</span>
+        <div class="bio-content">
+            <p>
+                I’m Areeb Haider, a software engineer focused on building reliable backend systems and clean web interfaces with C#, .NET, and Blazor.
+            </p>
+            <p>
+                I care about straightforward architecture, predictable behavior, and stripping out unnecessary complexity—whether I'm designing distributed schedulers like Chronos, real-time collaborative tools like Slate, or AI workflow platforms like Foundry.
+            </p>
+            <p>
+                I also spend time sharpening my fundamentals in data structures, algorithms, and C++ to write software that stays fast and maintainable under real-world load.
+            </p>
+        </div>
     </section>
 
-    <section class="education-snapshot">
-        <h3><strong>Education</strong></h3>
-        <p>
-        B.TECH — Final Year Undergraduate<br>
-        Parul University &middot; Expected [2027]
-        </p>
-        <p class="edu-focus">
-        Focus: Backend Systems, Full-Stack Web (C# / .NET / Blazor), Data Structures &amp; Algorithms (C++), and Operating Systems
-        </p>
+    <section class="about-panel education-snapshot">
+        <div class="edu-header">
+            <span class="section-label">Education</span>
+            <span class="edu-timeline">Expected 2027</span>
+        </div>
+
+        <h2 class="edu-degree">B.Tech — Final Year Undergraduate</h2>
+        <p class="edu-institution">Parul University</p>
+
+        <div class="edu-focus-block">
+            <span class="focus-label">Core Focus</span>
+            <p class="edu-focus">
+                Backend Systems, Full-Stack Web (C# / .NET / Blazor), Data Structures &amp; Algorithms (C++), and Operating Systems
+            </p>
+        </div>
     </section>
 
     <section class="experience-snapshot">
-    <h3><strong>Experience</strong></h3>
-        @foreach(var item in experiences)
-        {
-            <ExperienceCard Experience=item />
-        }
+        <div class="section-header">
+            <span class="section-label">Experience</span>
+            <h2>Where I’ve contributed</h2>
+        </div>
+
+        <div class="experience-grid">
+            @foreach (var item in experiences)
+            {
+                <ExperienceCard Experience="item" />
+            }
+        </div>
     </section>
 </article>
+
+<a href="files/Resume.pdf"
+   download="Areeb_Haider_Resume.pdf"
+   class="resume-sticker"
+   aria-label="Download Areeb Haider's Resume (PDF)">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    <span>Resume PDF</span>
+</a>

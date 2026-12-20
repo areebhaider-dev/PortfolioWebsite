@@ -6,6 +6,14 @@ public class PortfolioService
 {
     public IReadOnlyList<ProjectItem> GetProjects() => [
         new(
+            Title: "Social Media Web App",
+            Problem: "Standard social media authentication relies on static checks that struggle to adapt to suspicious login behavior, while users also need timely, reliable activity updates.",
+            Approach: "Implemented an ML-based Risk-Adaptive Authentication algorithm grounded in our research paper, built the real-time notification feature, and authored the authentication section and overall technical documentation.",
+            Result: "Delivered a full-stack social media platform with stronger, risk-aware account security, responsive user notifications, and well-documented architecture backed by published research.",
+            Technologies: "React 19, TypeScript, Node.js, Express 5, PostgreSQL (Neon), Drizzle ORM, Better Auth, Tailwind CSS",
+            RepoUrl: "https://github.com/areebhaider-dev/social-media-web-app-final-year-project"
+        ),
+        new(
             Title: "Slate",
             Problem: "When multiple people edit the same workspace at once, changes can overwrite each other or fall out of sync.",
             Approach: "Built a real-time shared workspace that syncs edits live across users and keeps everyone looking at the same version.",
@@ -74,33 +82,33 @@ public class PortfolioService
     ];
 
     public IReadOnlyList<ReviewItem> GetReviews() => [
-    new(
-        AuthorName: "Akhil Khatri",
-        Role: "Associate Systems Engineer",
-        Company: null,
-        Quote: "During our research paper and final-year social media project, we ran into tight bottlenecks trying to keep our system architecture aligned with our paper's findings as features kept shifting. Areeb stepped in to restructure the workflow—isolating the core modules, tightening the technical documentation, and helping us debug the integration issues so everything came together cleanly before submission.",
-        ProjectContext: "Research Paper & Final-Year Social Media Project",
-        ReferenceUrl: "https://www.linkedin.com/in/akil-khatri/",
-        Rating: 4
-    ),
-    new(
-        AuthorName: "Maaz Shaikh",
-        Role: "Lecturer in Computer Science and Engineering Department",
-        Company: null,
-        Quote: "Areeb was consistently attentive and analytically sharp in my lectures. Rather than settling for surface-level answers, he asked thoughtful questions about how concepts work under the hood and approached coursework and assignments with genuine discipline and clarity.",
-        ProjectContext: "Computer Science Coursework",
-        ReferenceUrl: "https://www.linkedin.com/in/maaz-shaikh-932374269/",
-        Rating: 5
-    ),
-    new(
-        AuthorName: "Dr. Ashwini Jha",
-        Role: "Associate Professor in CSE Dept. & Mentor in Final year project and Research",
-        Company: null,
-        Quote: "Areeb consistently stood out for his structured approach to problem-solving and clean implementation. During his final-year project and research paper evaluation, he didn't just present working features—he clearly justified the architectural trade-offs, responded thoughtfully to technical feedback, and maintained strong discipline in both code quality and documentation.",
-        ProjectContext: "Final year project & Research Paper",
-        ReferenceUrl: "https://www.linkedin.com/in/ashwinijha/",
-        Rating: 5
-    )
+        new(
+            AuthorName: "Akhil Khatri",
+            Role: "Associate Systems Engineer",
+            Company: null,
+            Quote: "During our research paper and final-year social media project, we ran into tight bottlenecks trying to keep our system architecture aligned with our paper's findings as features kept shifting. Areeb stepped in to restructure the workflow—isolating the core modules, tightening the technical documentation, and helping us debug the integration issues so everything came together cleanly before submission.",
+            ProjectContext: "Research Paper & Final-Year Social Media Project",
+            ReferenceUrl: "https://www.linkedin.com/in/akil-khatri/",
+            Rating: 4
+        ),
+        new(
+            AuthorName: "Maaz Shaikh",
+            Role: "Lecturer in Computer Science and Engineering Department",
+            Company: null,
+            Quote: "Areeb was consistently attentive and analytically sharp in my lectures. Rather than settling for surface-level answers, he asked thoughtful questions about how concepts work under the hood and approached coursework and assignments with genuine discipline and clarity.",
+            ProjectContext: "Computer Science Coursework",
+            ReferenceUrl: "https://www.linkedin.com/in/maaz-shaikh-932374269/",
+            Rating: 5
+        ),
+        new(
+            AuthorName: "Dr. Ashwini Jha",
+            Role: "Associate Professor in CSE Dept. & Mentor in Final year project and Research",
+            Company: null,
+            Quote: "Areeb consistently stood out for his structured approach to problem-solving and clean implementation. During his final-year project and research paper evaluation, he didn't just present working features—he clearly justified the architectural trade-offs, responded thoughtfully to technical feedback, and maintained strong discipline in both code quality and documentation.",
+            ProjectContext: "Final year project & Research Paper",
+            ReferenceUrl: "https://www.linkedin.com/in/ashwinijha/",
+            Rating: 5
+        )
     ];
 
 }

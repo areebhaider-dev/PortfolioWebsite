@@ -1,10 +1,145 @@
-.aboutme{
+/* Pages/About.razor.css */
+
+.aboutme {
     display: flex;
-    flex-wrap: wrap;
     flex-direction: column;
-
-    gap: 1rem;
-
-    padding: 0 0 1rem 0;
+    gap: 2rem;
+    max-width: 960px;
+    padding: 2rem 0 4.5rem;
 }
 
+/* Page header */
+.about-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.eyebrow,
+.section-label,
+.focus-label {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #3730a3;
+}
+
+.about-heading h1 {
+    margin: 0;
+    font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+/* Shared minimalist panel for Bio & Education */
+.about-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding: 1.75rem;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Bio section */
+.bio-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 72ch;
+}
+
+.bio-content p {
+    margin: 0;
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: #1e293b;
+}
+
+/* Education section */
+.edu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.edu-timeline {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #1e1b4b;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 0.25rem 0.75rem;
+}
+
+.edu-degree {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #0f172a;
+}
+
+.edu-institution {
+    margin: -0.45rem 0 0;
+    font-size: 0.92rem;
+    color: #64748b;
+}
+
+.edu-focus-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 0.35rem;
+    padding-top: 0.95rem;
+    border-top: 1px solid #f1f5f9;
+}
+
+.edu-focus {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #1e293b;
+}
+
+/* Experience section wrapper */
+.experience-snapshot {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+
+@media (max-width: 600px) {
+    .about-panel {
+        padding: 1.25rem;
+    }
+
+}
