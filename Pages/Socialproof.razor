@@ -1,20 +1,28 @@
 @page "/socialproof"
-
 @using Portfolio.Services
 @inject PortfolioService Service
 
-<section class="social-proof-section" aria-labelledby="social-proof-heading">
-    <div class="section-header">
-        <h2 id="social-proof-heading">@Title</h2>
+<section class="social-proof-page" aria-labelledby="social-proof-heading">
+    <header class="social-proof-heading">
+        <div class="heading-top">
+            <p class="eyebrow">Social Proof</p>
+            @if (reviews.Count > 0)
+            {
+                <span class="review-count">@reviews.Count @(reviews.Count == 1 ? "review" : "reviews")</span>
+            }
+        </div>
+        <h1 id="social-proof-heading">@Title</h1>
         @if (!string.IsNullOrWhiteSpace(Subtitle))
         {
-            <p class="section-subtitle">@Subtitle</p>
+            <p class="subtitle">@Subtitle</p>
         }
-    </div>
+    </header>
 
     @if (reviews.Count == 0)
     {
-        <p class="empty-state">No reviews added yet.</p>
+        <div class="empty-state">
+            <p>No reviews added yet. Check back soon.</p>
+        </div>
     }
     else
     {

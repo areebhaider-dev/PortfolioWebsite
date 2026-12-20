@@ -1,9 +1,7 @@
 @page "/services"
-
 @inject PortfolioService Service
 
-
-@code{
+@code {
     public IReadOnlyList<ServiceItem> services = [];
 
     protected override void OnInitialized()
@@ -12,8 +10,34 @@
     }
 }
 
+<section class="services-page" aria-labelledby="services-heading">
+    <header class="services-heading">
+        <div class="heading-top">
+            <p class="eyebrow">What I Offer</p>
+            @if (services.Count > 0)
+            {
+                <span class="service-count">@services.Count @(services.Count == 1 ? "service" : "services")</span>
+            }
+        </div>
+        <h1 id="services-heading">Services</h1>
+        <p class="subtitle">
+            Focused engineering support across backend systems, full-stack web applications, and clean, maintainable interfaces.
+        </p>
+    </header>
 
-@foreach(var item in services ){
-    <ServiceCard Service=item />
+    @if (services.Count == 0)
+    {
+        <div class="empty-state">
+            <p>No services are listed right now. Feel free to reach out directly on the contact page.</p>
+        </div>
     }
-
+    else
+    {
+        <div class="services-grid">
+            @foreach (var item in services)
+            {
+                <ServiceCard Service="item" />
+            }
+        </div>
+    }
+</section>

@@ -1,16 +1,43 @@
 @page "/projects"
-
 @inject PortfolioService Portfolio
 
-@code{
+@code {
     private IReadOnlyList<ProjectItem> projects = [];
+
     protected override void OnInitialized()
     {
         projects = Portfolio.GetProjects();
     }
 }
 
-@foreach(var item in projects)
-{
-    <ProjectCard Project=item />
-}
+<section class="projects-page" aria-labelledby="projects-heading">
+    <header class="projects-heading">
+        <div class="heading-top">
+            <p class="eyebrow">Selected Work</p>
+            @if (projects.Count > 0)
+            {
+                <span class="project-count">@projects.Count @(projects.Count == 1 ? "project" : "projects")</span>
+            }
+        </div>
+        <h1 id="projects-heading">Projects</h1>
+        <p class="subtitle">
+            Systems and full-stack applications focused on predictable architecture, clean interfaces, and practical problem-solving.
+        </p>
+    </header>
+
+    @if (projects.Count == 0)
+    {
+        <div class="empty-state">
+            <p>No projects are published yet. Check back soon.</p>
+        </div>
+    }
+    else
+    {
+        <div class="projects-grid">
+            @foreach (var item in projects)
+            {
+                <ProjectCard Project="item" />
+            }
+        </div>
+    }
+</section>

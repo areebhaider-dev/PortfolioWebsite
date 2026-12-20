@@ -1,0 +1,93 @@
+/* Pages/Socialproof.razor.css */
+
+.social-proof-page {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 960px;
+    padding: 2rem 0 4rem;
+}
+
+/* Page header */
+.social-proof-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.heading-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.eyebrow {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #3730a3;
+}
+
+.review-count {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #1e1b4b;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 0.2rem 0.7rem;
+}
+
+.social-proof-heading h1 {
+    margin: 0;
+    font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+.subtitle {
+    margin: 0.15rem 0 0;
+    max-width: 62ch;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: #64748b;
+}
+
+/* Responsive card grid */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+/* Empty state fallback */
+.empty-state {
+    padding: 2rem;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #64748b;
+    font-size: 0.92rem;
+}
+
+.empty-state p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .social-proof-page {
+        padding: 1.5rem 0 3rem;
+        gap: 1.5rem;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
