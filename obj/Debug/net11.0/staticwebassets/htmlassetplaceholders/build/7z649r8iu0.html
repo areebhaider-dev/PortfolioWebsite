@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <base href="/" />
+    <link href="_framework/dotnet.pk19mcilse.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-OVZ4HNW8+f4554rfnZgw8FQ4FQ3d+oRjl5PuTCJLLAQ=" />
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link href="Portfolio.styles.css" rel="stylesheet" />
+    <script type="importmap">{
+  "imports": {
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.Config.js": "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.Config.bc1lqv0j1j.js",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.js": "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.rjdcloqhyr.js",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.lib.module.js": "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.wkzlyf0kf5.lib.module.js",
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.ik9e6sl1oe.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.816pn5h37b.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.pk19mcilse.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.er77secmon.js",
+    "./lib/bootstrap/dist/js/bootstrap.js": "./lib/bootstrap/dist/js/bootstrap.5svw5dju7q.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "./lib/bootstrap/dist/js/bootstrap.bundle.lhbtj9850u.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "./lib/bootstrap/dist/js/bootstrap.bundle.min.wvublzrdv8.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "./lib/bootstrap/dist/js/bootstrap.esm.min.p88p7jyaev.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "./lib/bootstrap/dist/js/bootstrap.esm.whkg23h785.js",
+    "./lib/bootstrap/dist/js/bootstrap.min.js": "./lib/bootstrap/dist/js/bootstrap.min.5cl6jzyzps.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.Config.bc1lqv0j1j.js": "sha256-9Q8hXNzf1XDoor0my3YHBGgDYkJUOY1S0EZpkfdEuHI=",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.Config.js": "sha256-9Q8hXNzf1XDoor0my3YHBGgDYkJUOY1S0EZpkfdEuHI=",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.js": "sha256-abvFSgIZBXCYOb9vp+WcnIEf7wlpHRL/FqBn0HLJHHU=",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.rjdcloqhyr.js": "sha256-abvFSgIZBXCYOb9vp+WcnIEf7wlpHRL/FqBn0HLJHHU=",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.lib.module.js": "sha256-YKWGyTfCC3N4mli+KSo9g/Yg+KtBW20azchdiX+loVE=",
+    "./_framework/Microsoft.NET.Sdk.WebAssembly.HotReload.wkzlyf0kf5.lib.module.js": "sha256-YKWGyTfCC3N4mli+KSo9g/Yg+KtBW20azchdiX+loVE=",
+    "./_framework/blazor.webassembly.ik9e6sl1oe.js": "sha256-8m04B5bRZyZ/uufVgrxlxCtMir2neTrXaQv/2H5QXrY=",
+    "./_framework/blazor.webassembly.js": "sha256-8m04B5bRZyZ/uufVgrxlxCtMir2neTrXaQv/2H5QXrY=",
+    "./_framework/dotnet.js": "sha256-OVZ4HNW8+f4554rfnZgw8FQ4FQ3d+oRjl5PuTCJLLAQ=",
+    "./_framework/dotnet.native.816pn5h37b.js": "sha256-zGXiJ+npZsYxD0d1nYlvAtdFWhib8BblrcthbR6YiSk=",
+    "./_framework/dotnet.native.js": "sha256-zGXiJ+npZsYxD0d1nYlvAtdFWhib8BblrcthbR6YiSk=",
+    "./_framework/dotnet.pk19mcilse.js": "sha256-OVZ4HNW8+f4554rfnZgw8FQ4FQ3d+oRjl5PuTCJLLAQ=",
+    "./_framework/dotnet.runtime.er77secmon.js": "sha256-9gh2lBvX2GO80YcJjiqlkvTqf7geSLspIBdC3d43do0=",
+    "./_framework/dotnet.runtime.js": "sha256-9gh2lBvX2GO80YcJjiqlkvTqf7geSLspIBdC3d43do0=",
+    "./lib/bootstrap/dist/js/bootstrap.5svw5dju7q.js": "sha256-G26Fbopja83eRYjmOhBhztlu27RoEnslJDYpY01AIHk=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.lhbtj9850u.js": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.wvublzrdv8.js": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "sha256-PDbhjr4lOVee335EDz4CvMRsKtnvvFWyGbcyrzVdCqs=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "sha256-+SgIQa4A/4w2uqnoKYM92fyJPHDWe2PFUvYBqI/fvIE=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.p88p7jyaev.js": "sha256-+SgIQa4A/4w2uqnoKYM92fyJPHDWe2PFUvYBqI/fvIE=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.whkg23h785.js": "sha256-PDbhjr4lOVee335EDz4CvMRsKtnvvFWyGbcyrzVdCqs=",
+    "./lib/bootstrap/dist/js/bootstrap.js": "sha256-G26Fbopja83eRYjmOhBhztlu27RoEnslJDYpY01AIHk=",
+    "./lib/bootstrap/dist/js/bootstrap.min.5cl6jzyzps.js": "sha256-ew8UiV1pJH/YjpOEBInP1HxVvT/SfrCmwSoUzF9JIgc=",
+    "./lib/bootstrap/dist/js/bootstrap.min.js": "sha256-ew8UiV1pJH/YjpOEBInP1HxVvT/SfrCmwSoUzF9JIgc="
+  }
+}</script>
+</head>
+
+<body>
+    <div id="app">
+        <svg class="loading-progress">
+            <circle r="40%" cx="50%" cy="50%" />
+            <circle r="40%" cx="50%" cy="50%" />
+        </svg>
+        <div class="loading-progress-text"></div>
+    </div>
+
+    <div id="blazor-error-ui">
+        An unhandled error has occurred.
+        <a href="." class="reload">Reload</a>
+        <span class="dismiss">🗙</span>
+    </div>
+    <script src="_framework/blazor.webassembly.ik9e6sl1oe.js"></script>
+</body>
+
+</html>

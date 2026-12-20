@@ -1,0 +1,25 @@
+@using Portfolio.Models
+
+
+<article class="card">
+    <h3><b>Title: </b>@Project.Title</h3>
+    <p><b>problem: </b> @Project.Problem</p>
+    <p><b>approach: </b> @Project.Approach</p>
+    <p><b>result: </b>@Project.Result</p>
+    <p><b>Technologies: </b>@Project.Technologies</p>
+    <span class="repoUrl">
+        <p>Repo: <a href="@Project.RepoUrl" target="_blank"><b>Click Me
+             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg></b>
+            </a>
+        </p>
+    </span>
+</article>
+
+@code {
+    [Parameter, EditorRequired]
+    public required ProjectItem Project {get; set;}
+}

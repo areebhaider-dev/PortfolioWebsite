@@ -1,0 +1,29 @@
+@page "/about"
+
+@inject PortfolioService Experiences
+
+<article class="aboutme">
+    <section class="bio">
+        <h3><strong>Who am I?</strong></h3>
+        <p>I’m Areeb Haider, a software engineer focused on building reliable backend systems and clean web interfaces with C#, .NET, and Blazor.<br><br />I care about straightforward architecture, predictable behavior, and stripping out unnecessary complexity—whether I'm designing distributed schedulers like Chronos, real-time collaborative tools like Slate, or AI workflow platforms like Foundry. <br><br /> I also spend time sharpening my fundamentals in data structures, algorithms, and C++ to write software that stays fast and maintainable under real-world load.</p>
+    </section>
+
+    <section class="education-snapshot">
+        <h3><strong>Education</strong></h3>
+        <p>
+        B.TECH — Final Year Undergraduate<br>
+        Parul University &middot; Expected [2027]
+        </p>
+        <p class="edu-focus">
+        Focus: Backend Systems, Full-Stack Web (C# / .NET / Blazor), Data Structures &amp; Algorithms (C++), and Operating Systems
+        </p>
+    </section>
+
+    <section class="experience-snapshot">
+    <h3><strong>Experience</strong></h3>
+        @foreach(var item in Experiences.GetExperiences())
+        {
+            <ExperienceCard Experience=item />
+        }
+    </section>
+</article>

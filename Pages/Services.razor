@@ -1,0 +1,9 @@
+@page "/services"
+
+@inject PortfolioService Service
+
+<article class="services">
+    @foreach(var item in Service.GetServices()){
+    <ServiceCard Service=item />
+    }
+</article>

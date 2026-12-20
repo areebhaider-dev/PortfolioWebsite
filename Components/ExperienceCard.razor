@@ -1,0 +1,16 @@
+@using Portfolio.Models
+
+<article class="card">
+    <p><strong>Role:</strong> @Experience.Role</p>
+
+    <p><strong>Problem:</strong> @Experience.Problem</p>
+
+    <p><strong>Approach:</strong> @Experience.Approach</p>
+
+    <p><strong>Result:</strong> @Experience.Result</p>
+</article>
+
+@code{
+    [Parameter, EditorRequired]
+    public required ExperienceItem Experience {get; set;}
+}

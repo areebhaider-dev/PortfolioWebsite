@@ -1,0 +1,8 @@
+@page "/projects"
+
+@inject PortfolioService Portfolio
+
+@foreach(var item in Portfolio.GetProjects())
+{
+    <ProjectCard Project=item />
+}

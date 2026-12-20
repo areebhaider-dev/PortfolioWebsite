@@ -1,0 +1,13 @@
+@using Portfolio.Models
+
+<article class="card">
+    <p><strong>Title:</strong> @Service.Title</p>
+    <p><strong>Deliverables:</strong> @Service.Deliverables</p>
+    <p><strong>Ideal For:</strong> @Service.IdealFor</p>
+    <p><strong>Pricing:</strong> @Service.Pricing</p>
+</article>
+
+@code {
+    [Parameter, EditorRequired]
+    public required ServiceItem Service {get; set;}
+}
