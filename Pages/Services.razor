@@ -2,8 +2,18 @@
 
 @inject PortfolioService Service
 
-<article class="services">
-    @foreach(var item in Service.GetServices()){
+
+@code{
+    public IReadOnlyList<ServiceItem> services = [];
+
+    protected override void OnInitialized()
+    {
+        services = Service.GetServices();
+    }
+}
+
+
+@foreach(var item in services ){
     <ServiceCard Service=item />
     }
-</article>
+

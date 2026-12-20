@@ -1,1 +1,43 @@
 @page "/socialproof"
+
+@using Portfolio.Services
+@inject PortfolioService Service
+
+<section class="social-proof-section" aria-labelledby="social-proof-heading">
+    <div class="section-header">
+        <h2 id="social-proof-heading">@Title</h2>
+        @if (!string.IsNullOrWhiteSpace(Subtitle))
+        {
+            <p class="section-subtitle">@Subtitle</p>
+        }
+    </div>
+
+    @if (reviews.Count == 0)
+    {
+        <p class="empty-state">No reviews added yet.</p>
+    }
+    else
+    {
+        <div class="reviews-grid">
+            @foreach (var review in reviews)
+            {
+                <ReviewCard Review="review" />
+            }
+        </div>
+    }
+</section>
+
+@code {
+    [Parameter]
+    public string Title { get; set; } = "Reviews & Recommendations";
+
+    [Parameter]
+    public string? Subtitle { get; set; } = "Feedback from collaborators, teammates, and faculty.";
+
+    private IReadOnlyList<ReviewItem> reviews = [];
+
+    protected override void OnInitialized()
+    {
+        reviews = Service.GetReviews();
+    }
+}

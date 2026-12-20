@@ -2,6 +2,15 @@
 
 @inject PortfolioService Experiences
 
+@code{
+    public IReadOnlyList<ExperienceItem> experiences = [];
+
+    protected override void OnInitialized()
+    {
+        experiences = Experiences.GetExperiences();
+    }
+}
+
 <article class="aboutme">
     <section class="bio">
         <h3><strong>Who am I?</strong></h3>
@@ -21,7 +30,7 @@
 
     <section class="experience-snapshot">
     <h3><strong>Experience</strong></h3>
-        @foreach(var item in Experiences.GetExperiences())
+        @foreach(var item in experiences)
         {
             <ExperienceCard Experience=item />
         }

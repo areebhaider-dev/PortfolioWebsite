@@ -1,0 +1,44 @@
+@using Portfolio.Models
+
+<article class="review-card">
+    <div class="review-header">
+        @if (!string.IsNullOrWhiteSpace(Review.ProjectContext))
+        {
+            <span class="review-context">@Review.ProjectContext</span>
+        }
+        <span class="review-rating" aria-label="@($"{Review.Rating} out of 5 stars")">
+            @string.Concat(Enumerable.Repeat("★", Math.Clamp(Review.Rating, 0, 5)))
+        </span>
+    </div>
+
+    <blockquote class="review-quote">
+        “@Review.Quote”
+    </blockquote>
+
+    <footer class="review-footer">
+        <div class="review-author">
+            <strong class="author-name">@Review.AuthorName</strong>
+            <span class="author-meta">
+                @Review.Role@if (!string.IsNullOrWhiteSpace(Review.Company))
+                {
+                    @($" · {Review.Company}")
+                }
+            </span>
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(Review.ReferenceUrl))
+        {
+            <a href="@Review.ReferenceUrl"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="review-source">
+                Profile ↗
+            </a>
+        }
+    </footer>
+</article>
+
+@code {
+    [Parameter, EditorRequired]
+    public required ReviewItem Review { get; set; }
+}

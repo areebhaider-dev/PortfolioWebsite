@@ -2,7 +2,15 @@
 
 @inject PortfolioService Portfolio
 
-@foreach(var item in Portfolio.GetProjects())
+@code{
+    private IReadOnlyList<ProjectItem> projects = [];
+    protected override void OnInitialized()
+    {
+        projects = Portfolio.GetProjects();
+    }
+}
+
+@foreach(var item in projects)
 {
     <ProjectCard Project=item />
 }

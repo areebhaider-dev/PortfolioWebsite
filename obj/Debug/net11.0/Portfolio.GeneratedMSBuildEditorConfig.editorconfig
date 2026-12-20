@@ -33,22 +33,6 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ExperienceCard.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeHBlcmllbmNlQ2FyZC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/FilterBar.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xGaWx0ZXJCYXIucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ProjectCard.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQcm9qZWN0Q2FyZC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ServiceCard.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTZXJ2aWNlQ2FyZC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Pages/NotFound.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
@@ -68,6 +52,22 @@ build_metadata.AdditionalFiles.CssScope =
 [C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ExperienceCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeHBlcmllbmNlQ2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-aie80b3t3n
+
+[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ProjectCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQcm9qZWN0Q2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-60iimal51i
+
+[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ReviewCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSZXZpZXdDYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-hpduq02pu6
+
+[C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Components/ServiceCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTZXJ2aWNlQ2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-jym6eeu20d
 
 [C:/Users/haide/OneDrive/Desktop/codes/full-stack/Blazor/Portfolio/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=

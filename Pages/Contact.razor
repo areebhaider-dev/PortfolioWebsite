@@ -1,11 +1,10 @@
-
 @page "/contact"
 @inject IJSRuntime JSRuntime
 
-<section class="contact-page">
+<section class="contact-page" aria-labelledby="contact-heading">
     <div class="contact-heading">
         <p class="eyebrow">Get in touch</p>
-        <h1>Let’s work together.</h1>
+        <h1 id="contact-heading">Let’s work together.</h1>
         <p class="intro">
             Have a project in mind, or just want to say hello? Send me a message
             and I’ll get back to you soon.
@@ -13,36 +12,90 @@
     </div>
 
     <div class="contact-layout">
-        <div class="contact-details">
-            <div class="detail">
-                <span>Location</span>
-                <p>Available for remote work</p>
+        <aside class="contact-details">
+            <div class="detail-group">
+                <span class="detail-label">Availability &amp; Location</span>
+                <p class="location-primary">Available for remote work</p>
+                <ul class="location-list">
+                    <li>Ahmedabad, Gujarat</li>
+                    <li>Vadodara, Gujarat</li>
+                    <li>Hyderabad, Telangana</li>
+                </ul>
             </div>
 
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/areeb-haider-9b47a442b/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
-                <a href="https://github.com/areebhaider-dev" target="_blank" aria-label="GitHub">GitHub</a>
+            <div class="detail-group social-group">
+                <span class="detail-label">Connect</span>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/areeb-haider-9b47a442b/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link"
+                       aria-label="LinkedIn">
+                        LinkedIn
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/areebhaider-dev"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link"
+                       aria-label="GitHub">
+                        GitHub
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </a>
+                </div>
             </div>
-        </div>
+        </aside>
 
         <form class="contact-form" @onsubmit="HandleSubmit" @onsubmit:preventDefault>
-            <label for="contact-name">Name</label>
-            <input id="contact-name" type="text" @bind="name" required />
+            <div class="form-field">
+                <label class="field-label" for="contact-name">Name</label>
+                <input id="contact-name"
+                       class="field-input"
+                       type="text"
+                       placeholder="Your name"
+                       @bind="name"
+                       required />
+            </div>
 
-            <label for="project-enquiry">Project enquiry</label>
-            <input id="project-enquiry" type="text" list="enquiry-options" @bind="selectedEnquiry" required />
-            <datalist id="enquiry-options">
-                @foreach (var option in enquiryOptions)
-                {
-                    <option value="@option"></option>
-                }
-            </datalist>
+            <div class="form-field">
+                <label class="field-label" for="project-enquiry">Project enquiry</label>
+                <input id="project-enquiry"
+                       class="field-input"
+                       type="text"
+                       list="enquiry-options"
+                       placeholder="Select or type a topic"
+                       @bind="selectedEnquiry"
+                       required />
+                <datalist id="enquiry-options">
+                    @foreach (var option in enquiryOptions)
+                    {
+                        <option value="@option"></option>
+                    }
+                </datalist>
+            </div>
 
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" rows="5" @bind="message" required></textarea>
+            <div class="form-field">
+                <label class="field-label" for="contact-message">Message</label>
+                <textarea id="contact-message"
+                          class="field-input field-textarea"
+                          rows="5"
+                          placeholder="Tell me a bit about your project or question..."
+                          @bind="message"
+                          required></textarea>
+            </div>
 
-            <button class="button" type="submit">
+            <button class="submit-button" type="submit">
                 Send via WhatsApp
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
             </button>
         </form>
     </div>
@@ -53,18 +106,17 @@
     private string message = string.Empty;
     private string selectedEnquiry = string.Empty;
     private readonly string[] enquiryOptions =
-    {
+    [
         "Backend Architecture & API Development",
         "Full-Stack Web Applications (.NET & Blazor)",
         "Performance Audits & Technical Refactoring"
-    };
+    ];
 
     private string WhatsAppUrl =>
         $"https://wa.me/918849631326?text={Uri.EscapeDataString($"Hello Areeb,\nName: {name}\nProject enquiry: {selectedEnquiry}\nMessage: {message}")}";
 
     private async Task HandleSubmit()
     {
-
         try
         {
             await JSRuntime.InvokeVoidAsync("open", WhatsAppUrl, "_blank");
@@ -75,5 +127,3 @@
         }
     }
 }
-
-

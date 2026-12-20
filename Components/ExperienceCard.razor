@@ -1,16 +1,30 @@
 @using Portfolio.Models
 
-<article class="card">
-    <p><strong>Role:</strong> @Experience.Role</p>
+<article class="experience-card">
+    <div class="experience-header">
+        <span class="detail-label">Role</span>
+        <h3 class="experience-role">@Experience.Role</h3>
+    </div>
 
-    <p><strong>Problem:</strong> @Experience.Problem</p>
+    <div class="experience-body">
+        <div class="experience-detail">
+            <span class="detail-label">Problem</span>
+            <p class="detail-text">@Experience.Problem</p>
+        </div>
 
-    <p><strong>Approach:</strong> @Experience.Approach</p>
+        <div class="experience-detail">
+            <span class="detail-label">Approach</span>
+            <p class="detail-text">@Experience.Approach</p>
+        </div>
 
-    <p><strong>Result:</strong> @Experience.Result</p>
+        <div class="experience-detail">
+            <span class="detail-label">Result</span>
+            <p class="detail-text">@Experience.Result</p>
+        </div>
+    </div>
 </article>
 
-@code{
+@code {
     [Parameter, EditorRequired]
-    public required ExperienceItem Experience {get; set;}
+    public required ExperienceItem Experience { get; set; }
 }

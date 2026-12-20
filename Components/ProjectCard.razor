@@ -1,25 +1,51 @@
 @using Portfolio.Models
 
+<article class="project-card">
+    <div class="project-header">
+        <h3 class="project-title">@Project.Title</h3>
+    </div>
 
-<article class="card">
-    <h3><b>Title: </b>@Project.Title</h3>
-    <p><b>problem: </b> @Project.Problem</p>
-    <p><b>approach: </b> @Project.Approach</p>
-    <p><b>result: </b>@Project.Result</p>
-    <p><b>Technologies: </b>@Project.Technologies</p>
-    <span class="repoUrl">
-        <p>Repo: <a href="@Project.RepoUrl" target="_blank"><b>Click Me
-             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg></b>
+    <div class="project-body">
+        <div class="project-detail">
+            <span class="detail-label">Problem</span>
+            <p class="detail-text">@Project.Problem</p>
+        </div>
+
+        <div class="project-detail">
+            <span class="detail-label">Approach</span>
+            <p class="detail-text">@Project.Approach</p>
+        </div>
+
+        <div class="project-detail">
+            <span class="detail-label">Result</span>
+            <p class="detail-text">@Project.Result</p>
+        </div>
+    </div>
+
+    <footer class="project-footer">
+        <div class="project-tech">
+            <span class="detail-label">Technologies</span>
+            <p class="tech-text">@Project.Technologies</p>
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(Project.RepoUrl))
+        {
+            <a href="@Project.RepoUrl"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-repo">
+                View Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
             </a>
-        </p>
-    </span>
+        }
+    </footer>
 </article>
 
 @code {
     [Parameter, EditorRequired]
-    public required ProjectItem Project {get; set;}
+    public required ProjectItem Project { get; set; }
 }

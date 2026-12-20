@@ -1,13 +1,32 @@
 @using Portfolio.Models
 
-<article class="card">
-    <p><strong>Title:</strong> @Service.Title</p>
-    <p><strong>Deliverables:</strong> @Service.Deliverables</p>
-    <p><strong>Ideal For:</strong> @Service.IdealFor</p>
-    <p><strong>Pricing:</strong> @Service.Pricing</p>
+<article class="service-card">
+    <div class="service-header">
+        <span class="detail-label">Service</span>
+        <h3 class="service-title">@Service.Title</h3>
+    </div>
+
+    <div class="service-body">
+        <div class="service-detail">
+            <span class="detail-label">Deliverables</span>
+            <p class="detail-text">@Service.Deliverables</p>
+        </div>
+
+        <div class="service-detail">
+            <span class="detail-label">Ideal For</span>
+            <p class="detail-text">@Service.IdealFor</p>
+        </div>
+    </div>
+
+    <footer class="service-footer">
+        <div class="service-pricing">
+            <span class="detail-label">Pricing</span>
+            <p class="pricing-value">@Service.Pricing</p>
+        </div>
+    </footer>
 </article>
 
 @code {
     [Parameter, EditorRequired]
-    public required ServiceItem Service {get; set;}
+    public required ServiceItem Service { get; set; }
 }
