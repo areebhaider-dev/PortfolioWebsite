@@ -93,7 +93,7 @@ public class PortfolioService
         ),
         new(
             AuthorName: "Maaz Shaikh",
-            Role: "Lecturer in Computer Science and Engineering Department",
+            Role: "Lecturer in Artificial Intelligence & Data Science Department",
             Company: null,
             Quote: "Areeb was consistently attentive and analytically sharp in my lectures. Rather than settling for surface-level answers, he asked thoughtful questions about how concepts work under the hood and approached coursework and assignments with genuine discipline and clarity.",
             ProjectContext: "Computer Science Coursework",
