@@ -55,6 +55,14 @@ footer {
     z-index: 2;
 }
 
+footer span {
+    color: lightgreen;
+}
+
+footer svg{
+    margin: 0 0 0.2rem 0;
+}
+
 /* Sticky sticker-style Download Resume button */
 .resume-sticker {
     position: fixed;
@@ -65,6 +73,7 @@ footer {
     align-items: center;
     gap: 0.5rem;
     padding: 0.7rem 1.2rem;
+    margin: 0 0 1.5rem 0;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.02em;
@@ -101,6 +110,7 @@ footer {
         font-size: 0.8rem;
     }
 }
+
 
 
 /* Responsive design */
