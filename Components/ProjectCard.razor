@@ -3,6 +3,10 @@
 <article class="project-card">
     <div class="project-header">
         <h3 class="project-title">@Project.Title</h3>
+        @if (Project.Pending == true)
+        {
+            <span class="project-status">Work In Progress</span>
+        }
     </div>
 
     <div class="project-body">

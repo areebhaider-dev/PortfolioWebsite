@@ -19,7 +19,8 @@ public class PortfolioService
             Approach: "Built a real-time shared workspace that syncs edits live across users and keeps everyone looking at the same version.",
             Result: "Teams can collaborate smoothly at the same time with consistent state and clear change tracking.",
             Technologies: "C#, .NET, Blazor, SignalR",
-            RepoUrl: "https://github.com/areebhaider-dev/slate"
+            RepoUrl: "https://github.com/areebhaider-dev/slate",
+            Pending: true
         ),
         new(
             Title: "Foundry",
@@ -27,7 +28,8 @@ public class PortfolioService
             Approach: "Built a platform that organizes document search and AI agent steps in one reliable flow using .NET and a vector database.",
             Result: "AI responses stay grounded in actual data and complex multi-step tasks are easier to test, monitor, and reuse.",
             Technologies: "C#, .NET, Blazor, AI, Vector DB",
-            RepoUrl: "https://github.com/areebhaider-dev/foundry"
+            RepoUrl: "https://github.com/areebhaider-dev/foundry",
+            Pending: true
         ),
         new(
             Title: "Chronos",
@@ -35,29 +37,37 @@ public class PortfolioService
             Approach: "Built a task scheduler that queues jobs safely, prevents duplicate runs, and tracks live latency and system health.",
             Result: "High-volume tasks run reliably through failures, and bottlenecks are easy to spot before they affect users.",
             Technologies: "C#, .NET, gRPC, Kafka, Kubernetes",
-            RepoUrl: "https://github.com/areebhaider-dev/chronos"
+            RepoUrl: "https://github.com/areebhaider-dev/chronos",
+            Pending: true
         )    
       ];
 
     public IReadOnlyList<ExperienceItem> GetExperiences() => [
         new(
-            Role: "Creator & Backend Engineer — Chronos",
-            Problem: "Running lots of background jobs across multiple servers can cause tasks to run twice, drop during crashes, or slow down quietly.",
-            Approach: "Built a distributed task scheduler with idempotent execution, safe queueing, and live latency and health telemetry.",
-            Result: "High-volume jobs recover cleanly from node failures, and bottlenecks surface before they degrade user traffic."
-        ),
-        new(
-            Role: "Creator & Full-Stack Engineer — Slate",
-            Problem: "Multi-user workspaces easily drift out of sync, overwrite edits, or feel sluggish under concurrent updates.",
-            Approach: "Designed a real-time collaborative workspace with deterministic state synchronization and isolated UI components.",
-            Result: "Concurrent edits stay consistent with low perceived latency and predictable rendering across views."
-        ),
-        new(
-            Role: "Creator & Systems Engineer — Foundry",
-            Problem: "AI agent workflows and retrieval pipelines often turn into brittle scripts with poor traceability and inconsistent outputs.",
-            Approach: "Structured an orchestration layer that standardizes tool execution, context retrieval, and step-level observability.",
-            Result: "Multi-step agent runs are easier to debug, reproduce, and evolve without rewriting core application logic."
+            Role: "Team Engineer — Backend & Feed Architecture (Final Year Capstone)",
+            Problem: "Students lacked a dedicated, clutter-free campus social platform—announcements, club updates, and peer discussions were scattered across noisy group chats, and feeds easily became stale or duplicated under bursty campus activity.",
+            Approach: "Collaborated with a team on a campus social media web application featuring cursor-based feed pagination, idempotent write endpoints, optimistic client updates, and role-based moderation for student clubs and admins.",
+            Result: "Shipped a responsive, campus-focused platform with deterministic feed ordering, clean API boundaries across teammates' modules, and verified final-year demo and load-test results.",
+            Source: "https://puconnect.akilkhatri.me/"
         )
+        // new(
+        //     Role: "Creator & Backend Engineer — Chronos",
+        //     Problem: "Running lots of background jobs across multiple servers can cause tasks to run twice, drop during crashes, or slow down quietly.",
+        //     Approach: "Built a distributed task scheduler with idempotent execution, safe queueing, and live latency and health telemetry.",
+        //     Result: "High-volume jobs recover cleanly from node failures, and bottlenecks surface before they degrade user traffic."
+        // ),
+        // new(
+        //     Role: "Creator & Full-Stack Engineer — Slate",
+        //     Problem: "Multi-user workspaces easily drift out of sync, overwrite edits, or feel sluggish under concurrent updates.",
+        //     Approach: "Designed a real-time collaborative workspace with deterministic state synchronization and isolated UI components.",
+        //     Result: "Concurrent edits stay consistent with low perceived latency and predictable rendering across views."
+        // ),
+        // new(
+        //     Role: "Creator & Systems Engineer — Foundry",
+        //     Problem: "AI agent workflows and retrieval pipelines often turn into brittle scripts with poor traceability and inconsistent outputs.",
+        //     Approach: "Structured an orchestration layer that standardizes tool execution, context retrieval, and step-level observability.",
+        //     Result: "Multi-step agent runs are easier to debug, reproduce, and evolve without rewriting core application logic."
+        // )
     ];
 
     public IReadOnlyList<ServiceItem> GetServices() => [
@@ -84,12 +94,12 @@ public class PortfolioService
     public IReadOnlyList<ReviewItem> GetReviews() => [
         new(
             AuthorName: "Akhil Khatri",
-            Role: "Associate Systems Engineer",
+            Role: "Research & Development Partner",
             Company: null,
             Quote: "During our research paper and final-year social media project, we ran into tight bottlenecks trying to keep our system architecture aligned with our paper's findings as features kept shifting. Areeb stepped in to restructure the workflow—isolating the core modules, tightening the technical documentation, and helping us debug the integration issues so everything came together cleanly before submission.",
             ProjectContext: "Research Paper & Final-Year Social Media Project",
             ReferenceUrl: "https://www.linkedin.com/in/akil-khatri/",
-            Rating: 4
+            Rating: 5
         ),
         new(
             AuthorName: "Maaz Shaikh",

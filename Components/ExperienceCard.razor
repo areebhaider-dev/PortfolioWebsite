@@ -21,6 +21,17 @@
             <span class="detail-label">Result</span>
             <p class="detail-text">@Experience.Result</p>
         </div>
+        
+        @if (!string.IsNullOrWhiteSpace(Experience.Source))
+        {
+            <a href="@Experience.Source"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="experience-source">
+                Verify ↗
+            </a>
+        }
+
     </div>
 </article>
 
